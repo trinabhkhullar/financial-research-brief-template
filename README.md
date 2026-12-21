@@ -1,8 +1,8 @@
-# Day 5 | Final AI Research Brief and presentation
+# Financial Research Brief Template
 
-[AI Lab index](https://github.com/trinabhkhullar/mba-applied-finance-ai-lab) · [Previous day](https://github.com/trinabhkhullar/Day-04-Research-Synthesis)
+[All projects](https://github.com/trinabhkhullar/trinabhkhullar) · [Previous project](https://github.com/trinabhkhullar/financial-ai-reliability-tests)
 
-Start with the [brief outline](brief_outline.md) and [speaker plan](presentation/outline.md). Carry forward the approved Day 4 logs. The assessed brief, independent writing and presentation are pending.
+Start with the [brief outline](brief_outline.md) and [speaker plan](presentation/outline.md). Carry forward the approved research and peer review logs. The assessed brief, independent writing and presentation are pending.
 
 ## Problem
 
@@ -24,8 +24,8 @@ This folder contains research templates. No topic, author list, review or findin
 
 Document at least three real corrections. Include the claim, original source and reasoning behind each correction. An empty log is not evidence of accuracy.
 
-## Automated checks
+---
 
-Run `python -B check.py` from the repository root with Python 3.10–3.15. GitHub Actions runs the same checks on pushes and pull requests to main. Review each file before publishing. Keep credentials, student identifiers, workbooks and private submissions outside the repository.
+Review each file before publishing. Keep credentials, student identifiers, workbooks and private submissions outside the repository.
 
 Part of Trinabh Khullar’s Applied Finance AI Lab. AI assisted with code and documentation.
